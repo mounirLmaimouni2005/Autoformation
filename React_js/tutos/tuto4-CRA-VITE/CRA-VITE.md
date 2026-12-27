@@ -46,8 +46,8 @@ npm run build
 Run:
 
 ```bash
-npm create vite@latest my-vite-app -- --template react
-cd my-vite-app
+npm create vite@latest myfirs-app -- --template react
+cd myfirst-app
 npm install
 npm run dev
 ```
